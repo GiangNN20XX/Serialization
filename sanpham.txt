@@ -1,0 +1,5 @@
+SP01|Laptop Acer Aspire 7|Acer|18500000|Laptop gaming cau hinh manh, man hinh Full HD 144Hz
+SP02|Dien thoai iPhone 15 Pro|Apple|28990000|Thiet ke titan, chip A17 Pro, camera tele 5x
+SP03|Tai nghe Sony WH-1000XM5|Sony|7990000|Tai nghe chong on chu dong, pin 30 gio
+SP04|Tivi Samsung 55 inch QLED|Samsung|16900000|Man hinh 4K QLED, ho tro HDR10+
+SP05|Ban phim co Keychron K6|Keychron|2200000|Ban phim co khong day, switch Red
